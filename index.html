@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HP Spectre x360 | Experience Power & Elegance</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+
+        .hp-gradient {
+            background: linear-gradient(135deg, #0096D6 0%, #004F71 100%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero-mesh {
+            background-image: radial-gradient(at 0% 0%, hsla(210,100%,15%,1) 0, transparent 50%),
+                              radial-gradient(at 50% 0%, hsla(200,100%,25%,1) 0, transparent 50%),
+                              radial-gradient(at 100% 0%, hsla(190,100%,15%,1) 0, transparent 50%);
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #0096D6;
+            text-shadow: 0 0 8px rgba(0, 150, 214, 0.5);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-card border-none mt-4 mx-auto max-w-6xl left-0 right-0 rounded-full px-8 py-4 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <svg class="w-8 h-8 fill-current text-white" viewBox="0 0 24 24">
+                <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm0 2c5.523 0 10 4.477 10 10s-4.477 10-10 10-10-4.477-10-10 4.477-10 10-10zm-3 4v12h2v-5h2v5h2v-12h-2v5h-2v-5h-2z"/>
+            </svg>
+            <span class="text-xl font-bold tracking-tighter">HP ELITE</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#features" class="nav-link">Features</a>
+            <a href="#specs" class="nav-link">Specs</a>
+            <a href="#gallery" class="nav-link">Design</a>
+        </div>
+        <button class="hp-gradient px-6 py-2 rounded-full font-semibold hover:shadow-[0_0_20px_rgba(0,150,214,0.4)] transition-all">
+            Buy Now
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 hero-mesh">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right" data-aos-duration="1000">
+                <h2 class="text-blue-400 font-semibold tracking-widest uppercase mb-4">Masterpiece of Engineering</h2>
+                <h1 class="text-6xl md:text-8xl font-bold leading-tight mb-6">HP Spectre <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">x360</span></h1>
+                <p class="text-lg text-slate-400 mb-8 max-w-lg">
+                    The most powerful HP laptop yet. Crafted with precision, powered by Intel Core Ultra, and designed to move with you.
+                </p>
+                <div class="flex space-x-4">
+                    <button class="hp-gradient px-8 py-4 rounded-lg font-bold text-lg hover:scale-105 transition-transform">Get Started</button>
+                    <button class="bg-white/10 hover:bg-white/20 px-8 py-4 rounded-lg font-bold text-lg transition-colors">Watch Film</button>
+                </div>
+            </div>
+            <div class="relative" data-aos="zoom-in" data-aos-duration="1200">
+                <img src="https://images.unsplash.com/photo-1544006659-f0b21f04cb1d?auto=format&fit=crop&q=80&w=1000" alt="HP Laptop" class="rounded-2xl shadow-2xl animate-float">
+                <div class="absolute -bottom-10 -left-10 glass-card p-6 rounded-2xl hidden lg:block" data-aos="fade-up" data-aos-delay="500">
+                    <p class="text-blue-400 font-bold text-2xl">22 Hours</p>
+                    <p class="text-slate-400 text-sm">Battery Life</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-slate-900">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <p class="text-4xl font-bold mb-2">Intel Evo</p>
+                    <p class="text-slate-500 uppercase tracking-widest text-xs">Certified Platform</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <p class="text-4xl font-bold mb-2">4K OLED</p>
+                    <p class="text-slate-500 uppercase tracking-widest text-xs">Touch Display</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <p class="text-4xl font-bold mb-2">32GB</p>
+                    <p class="text-slate-500 uppercase tracking-widest text-xs">LPDDR5 RAM</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="400">
+                    <p class="text-4xl font-bold mb-2">Wi-Fi 7</p>
+                    <p class="text-slate-500 uppercase tracking-widest text-xs">Next-Gen Connectivity</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-32 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Innovation in every detail</h2>
+                <div class="w-24 h-1 hp-gradient mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-blue-500/50 transition-all duration-500" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 hp-gradient rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/20">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Extreme Performance</h3>
+                    <p class="text-slate-400">Powered by the latest 14th Gen Intel® Core™ i7 processors for seamless multitasking and content creation.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-blue-500/50 transition-all duration-500" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 hp-gradient rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/20">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">OLED Brilliance</h3>
+                    <p class="text-slate-400">Experience true blacks and vibrant colors on a stunning 4K OLED HDR display with 100% DCI-P3 coverage.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass-card p-10 rounded-3xl hover:border-blue-500/50 transition-all duration-500" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 hp-gradient rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/20">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Uncompromising Security</h3>
+                    <p class="text-slate-400">Keep your work private with an IR camera, fingerprint reader, and physical webcam shutter.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Section -->
+    <section id="specs" class="py-32 bg-slate-950">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&q=80&w=1000" alt="Tech Specs" class="rounded-3xl shadow-3xl">
+            </div>
+            <div data-aos="fade-left">
+                <h2 class="text-4xl font-bold mb-8">Technical Specifications</h2>
+                <div class="space-y-6">
+                    <div class="flex justify-between border-b border-white/10 pb-4">
+                        <span class="text-slate-400">Processor</span>
+                        <span class="font-semibold text-blue-400">Intel® Core™ Ultra 7</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-4">
+                        <span class="text-slate-400">Graphics</span>
+                        <span class="font-semibold text-blue-400">Intel® Arc™ Graphics</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-4">
+                        <span class="text-slate-400">Memory</span>
+                        <span class="font-semibold text-blue-400">Up to 32GB LPDDR5x</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-4">
+                        <span class="text-slate-400">Storage</span>
+                        <span class="font-semibold text-blue-400">Up to 2TB PCIe® Gen4 SSD</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-4">
+                        <span class="text-slate-400">Display</span>
+                        <span class="font-semibold text-blue-400">14" 2.8K OLED Touch</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-4">
+                        <span class="text-slate-400">Weight</span>
+                        <span class="font-semibold text-blue-400">1.45 kg</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery/Design -->
+    <section id="gallery" class="py-32 bg-slate-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-16" data-aos="fade-up">Designed for the Bold</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-3xl" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&q=80&w=600" class="hover:scale-110 transition-transform duration-700 w-full h-80 object-cover" alt="HP Detail">
+                </div>
+                <div class="overflow-hidden rounded-3xl" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&q=80&w=600" class="hover:scale-110 transition-transform duration-700 w-full h-80 object-cover" alt="HP Detail">
+                </div>
+                <div class="overflow-hidden rounded-3xl" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&q=80&w=600" class="hover:scale-110 transition-transform duration-700 w-full h-80 object-cover" alt="HP Detail">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Section -->
+    <section class="py-32 relative overflow-hidden">
+        <div class="absolute inset-0 bg-blue-600/10 opacity-30"></div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <div class="glass-card p-16 rounded-[3rem] border-white/20 shadow-2xl" data-aos="flip-up">
+                <h2 class="text-5xl font-bold mb-6">Ready to upgrade?</h2>
+                <p class="text-xl text-slate-300 mb-10 max-w-2xl mx-auto">Join thousands of professionals who have made the switch to HP Elite performance.</p>
+                <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6">
+                    <button class="hp-gradient w-full md:w-auto px-12 py-5 rounded-2xl font-bold text-xl hover:shadow-[0_0_30px_rgba(0,150,214,0.6)] transition-all">Configure Yours</button>
+                    <button class="border-2 border-white/20 w-full md:w-auto px-12 py-5 rounded-2xl font-bold text-xl hover:bg-white/10 transition-all">Find a Store</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-20 border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <svg class="w-8 h-8 fill-current text-white" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm0 2c5.523 0 10 4.477 10 10s-4.477 10-10 10-10-4.477-10-10 4.477-10 10-10zm-3 4v12h2v-5h2v5h2v-12h-2v5h-2v-5h-2z"/>
+                        </svg>
+                        <span class="text-2xl font-bold">HP ELITE</span>
+                    </div>
+                    <p class="text-slate-500">Pushing the boundaries of what a laptop can be. Designed for creators, by creators.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Products</h4>
+                    <ul class="text-slate-500 space-y-4">
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">Spectre Series</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">Envy Series</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">Pavilion</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">Gaming Laptops</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Support</h4>
+                    <ul class="text-slate-500 space-y-4">
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">Downloads</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">Security Center</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">Community</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Stay Updated</h4>
+                    <div class="flex flex-col space-y-4">
+                        <input type="email" placeholder="Enter your email" class="bg-white/5 border border-white/10 px-4 py-3 rounded-lg focus:outline-none focus:border-blue-500">
+                        <button class="hp-gradient py-3 rounded-lg font-bold">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/5 pt-8 text-center text-slate-500 text-sm">
+                <p>&copy; 2024 HP Development Company, L.P. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            offset: 100,
+            once: true
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-slate-900/90');
+                nav.classList.remove('glass-card');
+                nav.classList.add('shadow-2xl');
+            } else {
+                nav.classList.remove('bg-slate-900/90');
+                nav.classList.add('glass-card');
+                nav.classList.remove('shadow-2xl');
+            }
+        });
+
+        // Smooth Scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
